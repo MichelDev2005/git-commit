@@ -1,0 +1,4 @@
+interface:
+  display_name: "Git Commit"
+  short_description: "Create local Git commits in pt-BR or English"
+  default_prompt: "Use $git-commit to review my changes and create a local commit in my configured language."
